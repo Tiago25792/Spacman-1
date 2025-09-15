@@ -1,0 +1,26 @@
+{
+  "name": "tipminer-spaceman",
+  "version": "1.0.0",
+  "description": "Sistema de Coleta Automatizada de Resultados do Spaceman",
+  "main": "src/main.py",
+  "scripts": {
+    "start": "python src/main.py",
+    "dev": "python src/main.py",
+    "build": "echo 'Build completed'",
+    "install": "pip install -r requirements.txt"
+  },
+  "keywords": [
+    "tipminer",
+    "spaceman",
+    "scraping",
+    "automation",
+    "flask",
+    "react"
+  ],
+  "author": "TipMiner Spaceman Team",
+  "license": "MIT",
+  "engines": {
+    "python": "3.11.x"
+  }
+}
+

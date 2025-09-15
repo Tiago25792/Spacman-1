@@ -1,0 +1,100 @@
+[
+  {
+    "multiplier": "14,07x",
+    "sequence": 14,
+    "time": "14:29:10",
+    "timestamp": "2025-09-15T14:34:01.295902",
+    "raw_text": "14,07x 14:29:10"
+  },
+  {
+    "multiplier": "1,18x",
+    "sequence": 13,
+    "time": "14:29:35",
+    "timestamp": "2025-09-15T14:34:01.295900",
+    "raw_text": "1,18x 14:29:35"
+  },
+  {
+    "multiplier": "1,97x",
+    "sequence": 12,
+    "time": "14:29:45",
+    "timestamp": "2025-09-15T14:34:01.295898",
+    "raw_text": "1,97x 14:29:45"
+  },
+  {
+    "multiplier": "79,66x",
+    "sequence": 11,
+    "time": "14:29:56",
+    "timestamp": "2025-09-15T14:34:01.295896",
+    "raw_text": "79,66x 14:29:56"
+  },
+  {
+    "multiplier": "43,70x",
+    "sequence": 10,
+    "time": "14:30:52",
+    "timestamp": "2025-09-15T14:34:01.295895",
+    "raw_text": "43,70x 14:30:52"
+  },
+  {
+    "multiplier": "22,50x",
+    "sequence": 9,
+    "time": "14:31:26",
+    "timestamp": "2025-09-15T14:34:01.295893",
+    "raw_text": "22,50x 14:31:26"
+  },
+  {
+    "multiplier": "9,66x",
+    "sequence": 8,
+    "time": "14:31:39",
+    "timestamp": "2025-09-15T14:34:01.295891",
+    "raw_text": "9,66x 14:31:39"
+  },
+  {
+    "multiplier": "1,21x",
+    "sequence": 7,
+    "time": "14:31:59",
+    "timestamp": "2025-09-15T14:34:01.295889",
+    "raw_text": "1,21x 14:31:59"
+  },
+  {
+    "multiplier": "1,02x",
+    "sequence": 6,
+    "time": "14:32:20",
+    "timestamp": "2025-09-15T14:34:01.295887",
+    "raw_text": "1,02x 14:32:20"
+  },
+  {
+    "multiplier": "1,05x",
+    "sequence": 5,
+    "time": "14:32:37",
+    "timestamp": "2025-09-15T14:34:01.295885",
+    "raw_text": "1,05x 14:32:37"
+  },
+  {
+    "multiplier": "1,06x",
+    "sequence": 4,
+    "time": "14:33:19",
+    "timestamp": "2025-09-15T14:34:01.295883",
+    "raw_text": "1,06x 14:33:19"
+  },
+  {
+    "multiplier": "1,00x",
+    "sequence": 3,
+    "time": "14:33:31",
+    "timestamp": "2025-09-15T14:34:01.295881",
+    "raw_text": "1,00x 14:33:31"
+  },
+  {
+    "multiplier": "1.5x",
+    "sequence": 2,
+    "time": "14:33:49",
+    "timestamp": "2025-09-15T14:34:01.295880",
+    "raw_text": "1.5x 14:33:49"
+  },
+  {
+    "multiplier": "1.01x",
+    "sequence": 1,
+    "time": "14:34:00",
+    "timestamp": "2025-09-15T14:34:01.295870",
+    "raw_text": "1.01x 14:34:00"
+  }
+]
